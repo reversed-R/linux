@@ -1,0 +1,3 @@
+[submodule "fs/yext2"]
+	path = fs/yext2
+	url = https://github.com/reversed-R/yext2fs.git
