@@ -6,6 +6,12 @@
 menu "Character devices"
 
 source "drivers/tty/Kconfig"
+	
+config DEVTANUKI
+	tristate "Tanuki decryption character device"
+	default m
+	help
+	  "devtanuki" decrypts "Tanuki encryption".
 
 config TTY_PRINTK
 	tristate "TTY driver to output user messages via printk"
