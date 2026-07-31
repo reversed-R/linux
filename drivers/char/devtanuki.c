@@ -214,6 +214,7 @@ struct file_operations devtanuki_fops = {
 	.read = devtanuki_read,
 	.write = devtanuki_write,
 	.unlocked_ioctl = devtanuki_ioctl,
+	.llseek = default_llseek,
 };
 
 struct proc_ops devtanuki_proc_fops = {
@@ -222,6 +223,7 @@ struct proc_ops devtanuki_proc_fops = {
 	.proc_read = devtanuki_read,
 	.proc_write = devtanuki_write,
 	.proc_ioctl = devtanuki_ioctl,
+	.proc_lseek = default_llseek,
 };
 
 static int __init devtanuki_init(void)
